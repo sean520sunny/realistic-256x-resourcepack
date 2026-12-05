@@ -32,7 +32,7 @@
 - 绯红和诡异菌核的侧面做成了流动动画。纵向 sprite sheet 配 .png.mcmeta，用 interpolate
   过渡，循环起来看不出接缝。
 
-最终一共 197 张贴图，外加 2 个动画元数据文件。
+最终一共 200 张贴图，外加 2 个动画元数据文件。
 
 ## 主要贴图清单
 - grass_block_top.png 草方块顶部（写实草地，去掉了素材边缘的白框，平铺没有网格轮廓）
@@ -111,6 +111,12 @@
 - 菌丝体：`block/mycelium_top.png` + `block/mycelium_side.png`（暗紫灰菌丝地表 / 泥土带紫边侧面）
 - 红棕两色共用一张底图染色；两个蘑菇方块是独立方块，不是同一个
 
+## 地面覆盖物（3 张，俯视散落）
+- `block/leaf_litter.png` 枯叶堆（橙褐枯叶散落一地）
+- `block/wildflowers.png` 野花簇（黄白蓝小野花俯视散落，带绿叶）
+- `block/pink_petals.png` 粉红色花簇（粉色樱花花瓣散落）
+- 都是 AI 写实底图抠黑底做成，俯视平面视角，对应原版的地面覆盖物
+
 台阶、楼梯、墙、压力板、按钮这些形状变体不用单独做贴图，游戏会自动调用上面这些原方块贴图。
 
 除了菌核侧面的动画 sprite sheet（256×2048，8 帧纵向排列）和床贴图，其它都是 256×256。
@@ -176,7 +182,7 @@ separate textures, since the game pulls the base block texture on its own.
 - Crimson and warped stem sides are animated. A vertical sprite sheet with .png.mcmeta, smoothed
   with interpolate, loops without a visible jump.
 
-All in all that is 197 textures plus 2 animation metadata files.
+All in all that is 200 textures plus 2 animation metadata files.
 
 ## Main texture list
 - grass_block_top.png Grass block top (realistic grass, source halo removed, no grid when tiled)
@@ -258,6 +264,12 @@ All in all that is 197 textures plus 2 animation metadata files.
   solid and seamless; red with white spots / plain brown). These are two separate blocks, not one.
 - Mushroom stem: `block/mushroom_stem.png` (cream vertical grain, procedural)
 - Mycelium: `block/mycelium_top.png` + `block/mycelium_side.png` (dark purple-grey fungal soil / dirt with purple rim)
+
+## Ground cover (3 textures, top-down scatter)
+- `block/leaf_litter.png` Fallen leaves (orange-brown dry leaves scattered on the ground)
+- `block/wildflowers.png` Wildflowers (small yellow white and blue blossoms scattered from above)
+- `block/pink_petals.png` Pink petals (scattered cherry blossom petals)
+- All from AI realistic bases with black background cut out, top-down flat view, matching the vanilla ground-cover style
 
 Shape variants like slabs, stairs, walls, pressure plates and buttons need no separate textures.
 The game reuses the base block textures listed above.

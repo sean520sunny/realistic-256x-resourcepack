@@ -5,6 +5,17 @@ A realistic 256X resource pack for Minecraft Java Edition 1.21.11. This file rec
 
 ---
 
+## v1.4.2 — 地面覆盖物 / Ground Cover
+
+新增 3 张俯视散落的地面覆盖物贴图，材质包扩充至 200 张。
+
+Adds 3 top-down ground-cover textures, bringing the pack to 200 textures.
+
+- `block/leaf_litter.png` 枯叶堆（橙褐枯叶散落）
+- `block/wildflowers.png` 野花簇（黄白蓝小野花俯视散落；用 AI 重置过形态，从立着的草丛改为俯视散落小花）
+- `block/pink_petals.png` 粉红色花簇（粉色花瓣散落）
+- 都是 AI 写实底图抠黑底，俯视平面视角
+
 ## v1.4.1 — 蘑菇与菌丝体 / Mushrooms & Mycelium
 
 新增 7 张蘑菇类贴图，材质包扩充至 197 张。
