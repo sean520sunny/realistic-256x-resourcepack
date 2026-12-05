@@ -25,12 +25,14 @@
   再染成 16 色，32 张放一起质感区分很清楚。
 - 花一共 22 种（17 小 + 5 大）。AI 画写实花，抠掉黑底，同形态的花共用一张底图染色，
   比如四种郁金香、三种蓝花都是从一张底图变出来的。大花拆成上下两片，对应原版的 top/bottom。
+- 蘑菇类 7 张：红棕两色共用底图染色，两个蘑菇方块是独立方块；蘑菇柄是程序生成的米白竖纹，
+  没用 AI。菌丝体顶面是暗紫灰菌丝地表，侧面是泥土带紫边。
 - 草地边缘原来有一圈素材自带的白框，已经修掉了，平铺看不出网格。
 - 原木侧面的树皮和裂纹改成周期噪声生成，接缝在生成的时候就不存在，不是事后补的。
 - 绯红和诡异菌核的侧面做成了流动动画。纵向 sprite sheet 配 .png.mcmeta，用 interpolate
   过渡，循环起来看不出接缝。
 
-最终一共 190 张贴图，外加 2 个动画元数据文件。
+最终一共 197 张贴图，外加 2 个动画元数据文件。
 
 ## 主要贴图清单
 - grass_block_top.png 草方块顶部（写实草地，去掉了素材边缘的白框，平铺没有网格轮廓）
@@ -102,6 +104,13 @@
 - 都是 AI 写实底图抠黑底做成，256×256 透明背景；四种郁金香共用一张白花底图染色，
   大花按原版拆成上下两片
 
+## 蘑菇与菌丝体（7 张）
+- 小蘑菇：`block/red_mushroom.png` + `block/brown_mushroom.png`（红伞白点 / 棕伞，透明背景）
+- 蘑菇方块：`block/red_mushroom_block.png` + `block/brown_mushroom_block.png`（巨型蘑菇伞盖，实心无缝；红底白点 / 棕底纯色）
+- 蘑菇柄：`block/mushroom_stem.png`（米白竖纹，程序生成）
+- 菌丝体：`block/mycelium_top.png` + `block/mycelium_side.png`（暗紫灰菌丝地表 / 泥土带紫边侧面）
+- 红棕两色共用一张底图染色；两个蘑菇方块是独立方块，不是同一个
+
 台阶、楼梯、墙、压力板、按钮这些形状变体不用单独做贴图，游戏会自动调用上面这些原方块贴图。
 
 除了菌核侧面的动画 sprite sheet（256×2048，8 帧纵向排列）和床贴图，其它都是 256×256。
@@ -157,6 +166,9 @@ separate textures, since the game pulls the base block texture on its own.
   background is cut out, and flowers of the same shape share one base with a different dye —
   the four tulips and three blue flowers each come from a single source. Tall flowers are split
   into top and bottom halves to match the vanilla layout.
+- Seven mushroom textures: red and brown variants share one dyed base, with two separate mushroom
+  blocks. The mushroom stem uses procedural cream vertical grain instead of AI. Mycelium top is a
+  dark purple-grey fungal soil, and the side is dirt with a purple rim.
 - The grass edge used to carry a white halo from the source image. That is cleaned up, so tiling
   shows no grid.
 - Log sides now generate bark and cracks from periodic noise. The seam never exists in the first
@@ -164,7 +176,7 @@ separate textures, since the game pulls the base block texture on its own.
 - Crimson and warped stem sides are animated. A vertical sprite sheet with .png.mcmeta, smoothed
   with interpolate, loops without a visible jump.
 
-All in all that is 190 textures plus 2 animation metadata files.
+All in all that is 197 textures plus 2 animation metadata files.
 
 ## Main texture list
 - grass_block_top.png Grass block top (realistic grass, source halo removed, no grid when tiled)
@@ -239,6 +251,13 @@ All in all that is 190 textures plus 2 animation metadata files.
   peony, pitcher plant
 - All are AI realistic bases with the black background cut out, 256×256 with transparency. The four
   tulips share one white base with different dyes; tall flowers are split into top and bottom halves.
+
+## Mushrooms and mycelium (7 textures)
+- Small mushrooms: `block/red_mushroom.png` + `block/brown_mushroom.png` (red with white spots / brown cap, transparent)
+- Mushroom blocks: `block/red_mushroom_block.png` + `block/brown_mushroom_block.png` (giant mushroom caps,
+  solid and seamless; red with white spots / plain brown). These are two separate blocks, not one.
+- Mushroom stem: `block/mushroom_stem.png` (cream vertical grain, procedural)
+- Mycelium: `block/mycelium_top.png` + `block/mycelium_side.png` (dark purple-grey fungal soil / dirt with purple rim)
 
 Shape variants like slabs, stairs, walls, pressure plates and buttons need no separate textures.
 The game reuses the base block textures listed above.

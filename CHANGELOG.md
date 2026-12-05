@@ -5,6 +5,18 @@ A realistic 256X resource pack for Minecraft Java Edition 1.21.11. This file rec
 
 ---
 
+## v1.4.1 — 蘑菇与菌丝体 / Mushrooms & Mycelium
+
+新增 7 张蘑菇类贴图，材质包扩充至 197 张。
+
+Adds 7 mushroom textures, bringing the pack to 197 textures.
+
+- **小蘑菇 / Small mushrooms**：红色蘑菇、棕色蘑菇（红伞白点 / 棕伞，透明背景）
+- **蘑菇方块 / Mushroom blocks**：红色蘑菇方块、棕色蘑菇方块 —— 两个独立方块，巨型蘑菇伞盖，红底白点 / 棕底纯色
+- **蘑菇柄 / Mushroom stem**：米白竖纹，程序生成
+- **菌丝体 / Mycelium**：顶面（暗紫灰菌丝地表）+ 侧面（泥土带紫边）
+- 红棕两色共用一张 AI 底图染色，蘑菇柄程序生成
+
 ## v1.4.0 — 花卉全集 / All Flowers
 
 新增 17 种小型花与 5 种大型花共 22 种花，材质包扩充至 190 张贴图。
