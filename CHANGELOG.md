@@ -5,6 +5,19 @@ A realistic 256X resource pack for Minecraft Java Edition 1.21.11. This file rec
 
 ---
 
+## v1.5.0 — 五种珊瑚块 / Five Coral Blocks
+
+新增五种珊瑚块贴图，材质包扩充至 205 张。
+
+Adds five coral block textures, bringing the pack to 205 textures.
+
+- `block/tube_coral_block.png` 管珊瑚块（蓝色密集小管口）
+- `block/brain_coral_block.png` 脑纹珊瑚块（粉色脑回蜿蜒纹）
+- `block/bubble_coral_block.png` 气泡珊瑚块（紫色气泡簇）
+- `block/fire_coral_block.png` 火珊瑚块（红色火苗状分枝）
+- `block/horn_coral_block.png` 鹿角珊瑚块（黄色鹿角分叉）
+- 五种纹理差异大，各自独立 AI 生成，实心无缝；写实底图提亮加饱和贴近原版鲜亮色板
+
 ## v1.4.2 — 地面覆盖物 / Ground Cover
 
 新增 3 张俯视散落的地面覆盖物贴图，材质包扩充至 200 张。

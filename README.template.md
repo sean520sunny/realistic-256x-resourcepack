@@ -32,7 +32,7 @@
 - 绯红和诡异菌核的侧面做成了流动动画。纵向 sprite sheet 配 .png.mcmeta，用 interpolate
   过渡，循环起来看不出接缝。
 
-最终一共 200 张贴图，外加 2 个动画元数据文件。
+最终一共 205 张贴图，外加 2 个动画元数据文件。
 
 ## 主要贴图清单
 - grass_block_top.png 草方块顶部（写实草地，去掉了素材边缘的白框，平铺没有网格轮廓）
@@ -117,6 +117,14 @@
 - `block/pink_petals.png` 粉红色花簇（粉色樱花花瓣散落）
 - 都是 AI 写实底图抠黑底做成，俯视平面视角，对应原版的地面覆盖物
 
+## 珊瑚块（5 种，实心无缝）
+- `block/tube_coral_block.png` 管珊瑚块（蓝色密集小管口）
+- `block/brain_coral_block.png` 脑纹珊瑚块（粉色脑回蜿蜒纹）
+- `block/bubble_coral_block.png` 气泡珊瑚块（紫色气泡簇）
+- `block/fire_coral_block.png` 火珊瑚块（红色火苗状分枝）
+- `block/horn_coral_block.png` 鹿角珊瑚块（黄色鹿角分叉）
+- 五种纹理差异大，各自独立 AI 生成；写实底图经提亮加饱和，贴近原版鲜亮色板
+
 台阶、楼梯、墙、压力板、按钮这些形状变体不用单独做贴图，游戏会自动调用上面这些原方块贴图。
 
 除了菌核侧面的动画 sprite sheet（256×2048，8 帧纵向排列）和床贴图，其它都是 256×256。
@@ -182,7 +190,7 @@ separate textures, since the game pulls the base block texture on its own.
 - Crimson and warped stem sides are animated. A vertical sprite sheet with .png.mcmeta, smoothed
   with interpolate, loops without a visible jump.
 
-All in all that is 200 textures plus 2 animation metadata files.
+All in all that is 205 textures plus 2 animation metadata files.
 
 ## Main texture list
 - grass_block_top.png Grass block top (realistic grass, source halo removed, no grid when tiled)
@@ -270,6 +278,14 @@ All in all that is 200 textures plus 2 animation metadata files.
 - `block/wildflowers.png` Wildflowers (small yellow white and blue blossoms scattered from above)
 - `block/pink_petals.png` Pink petals (scattered cherry blossom petals)
 - All from AI realistic bases with black background cut out, top-down flat view, matching the vanilla ground-cover style
+
+## Coral blocks (5 kinds, solid and seamless)
+- `block/tube_coral_block.png` Tube coral (dense blue tube openings)
+- `block/brain_coral_block.png` Brain coral (winding pink brain-like ridges)
+- `block/bubble_coral_block.png` Bubble coral (purple rounded vesicles)
+- `block/fire_coral_block.png` Fire coral (red flame-like branches)
+- `block/horn_coral_block.png` Horn coral (golden antler-like branches)
+- Five distinct textures, each independently generated; realistic bases brightened and saturated to match the vivid vanilla palette
 
 Shape variants like slabs, stairs, walls, pressure plates and buttons need no separate textures.
 The game reuses the base block textures listed above.
