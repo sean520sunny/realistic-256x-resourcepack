@@ -5,6 +5,19 @@ A realistic 256X resource pack for Minecraft Java Edition 1.21.11. This file rec
 
 ---
 
+## v1.5.1 — 五种珊瑚植株 / Five Coral Plants
+
+新增五种珊瑚植株贴图，材质包扩充至 210 张。
+
+Adds five coral plant textures, bringing the pack to 210 textures.
+
+- `block/tube_coral.png` 管珊瑚（蓝色管状丛）
+- `block/brain_coral.png` 脑纹珊瑚（粉色细枝分叉）
+- `block/bubble_coral.png` 气泡珊瑚（紫色圆泡团）
+- `block/fire_coral.png` 火珊瑚（红色分叉枝）
+- `block/horn_coral.png` 鹿角珊瑚（黄金鹿角枝）
+- 十字花镂空植株，和 v1.5.0 的实心珊瑚块是不同的方块；AI 写实底图抠黑底，火珊瑚程序化加粗
+
 ## v1.5.0 — 五种珊瑚块 / Five Coral Blocks
 
 新增五种珊瑚块贴图，材质包扩充至 205 张。

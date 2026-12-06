@@ -32,7 +32,7 @@
 - 绯红和诡异菌核的侧面做成了流动动画。纵向 sprite sheet 配 .png.mcmeta，用 interpolate
   过渡，循环起来看不出接缝。
 
-最终一共 205 张贴图，外加 2 个动画元数据文件。
+最终一共 210 张贴图，外加 2 个动画元数据文件。
 
 ## 主要贴图清单
 - grass_block_top.png 草方块顶部（写实草地，去掉了素材边缘的白框，平铺没有网格轮廓）
@@ -125,6 +125,14 @@
 - `block/horn_coral_block.png` 鹿角珊瑚块（黄色鹿角分叉）
 - 五种纹理差异大，各自独立 AI 生成；写实底图经提亮加饱和，贴近原版鲜亮色板
 
+## 珊瑚植株（5 种，镂空透明）
+- `block/tube_coral.png` 管珊瑚（蓝色管状丛）
+- `block/brain_coral.png` 脑纹珊瑚（粉色细枝分叉）
+- `block/bubble_coral.png` 气泡珊瑚（紫色圆泡团）
+- `block/fire_coral.png` 火珊瑚（红色分叉枝）
+- `block/horn_coral.png` 鹿角珊瑚（黄金鹿角枝）
+- 十字花镂空植株，和上面的实心珊瑚块是不同的方块；AI 写实底图抠黑底，火珊瑚做了程序化加粗
+
 台阶、楼梯、墙、压力板、按钮这些形状变体不用单独做贴图，游戏会自动调用上面这些原方块贴图。
 
 除了菌核侧面的动画 sprite sheet（256×2048，8 帧纵向排列）和床贴图，其它都是 256×256。
@@ -190,7 +198,7 @@ separate textures, since the game pulls the base block texture on its own.
 - Crimson and warped stem sides are animated. A vertical sprite sheet with .png.mcmeta, smoothed
   with interpolate, loops without a visible jump.
 
-All in all that is 205 textures plus 2 animation metadata files.
+All in all that is 210 textures plus 2 animation metadata files.
 
 ## Main texture list
 - grass_block_top.png Grass block top (realistic grass, source halo removed, no grid when tiled)
@@ -286,6 +294,14 @@ All in all that is 205 textures plus 2 animation metadata files.
 - `block/fire_coral_block.png` Fire coral (red flame-like branches)
 - `block/horn_coral_block.png` Horn coral (golden antler-like branches)
 - Five distinct textures, each independently generated; realistic bases brightened and saturated to match the vivid vanilla palette
+
+## Coral plants (5 kinds, cutout transparent)
+- `block/tube_coral.png` Tube coral (cluster of blue tubes)
+- `block/brain_coral.png` Brain coral (pink thin branches)
+- `block/bubble_coral.png` Bubble coral (purple rounded vesicles)
+- `block/fire_coral.png` Fire coral (red branching)
+- `block/horn_coral.png` Horn coral (golden antler branches)
+- Cutout cross plants, distinct blocks from the solid coral blocks above; AI realistic bases with black background cut out, fire coral branches thickened procedurally
 
 Shape variants like slabs, stairs, walls, pressure plates and buttons need no separate textures.
 The game reuses the base block textures listed above.
