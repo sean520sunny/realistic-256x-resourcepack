@@ -32,7 +32,7 @@
 - 绯红和诡异菌核的侧面做成了流动动画。纵向 sprite sheet 配 .png.mcmeta，用 interpolate
   过渡，循环起来看不出接缝。
 
-最终一共 210 张贴图，外加 2 个动画元数据文件。
+最终一共 215 张贴图，外加 2 个动画元数据文件。
 
 ## 主要贴图清单
 - grass_block_top.png 草方块顶部（写实草地，去掉了素材边缘的白框，平铺没有网格轮廓）
@@ -133,6 +133,14 @@
 - `block/horn_coral.png` 鹿角珊瑚（黄金鹿角枝）
 - 十字花镂空植株，和上面的实心珊瑚块是不同的方块；AI 写实底图抠黑底，火珊瑚做了程序化加粗
 
+## 珊瑚扇（5 种，低矮扇形镂空）
+- `block/tube_coral_fan.png` 管珊瑚扇（蓝色矮扇）
+- `block/brain_coral_fan.png` 脑纹珊瑚扇（粉色分叉扇）
+- `block/bubble_coral_fan.png` 气泡珊瑚扇（紫色团扇）
+- `block/fire_coral_fan.png` 火珊瑚扇（红色密枝扇）
+- `block/horn_coral_fan.png` 鹿角珊瑚扇（黄金扁平扇）
+- 低矮半圆扇形十字花，和珊瑚块、珊瑚植株是三类不同方块；AI 写实底图抠黑底
+
 台阶、楼梯、墙、压力板、按钮这些形状变体不用单独做贴图，游戏会自动调用上面这些原方块贴图。
 
 除了菌核侧面的动画 sprite sheet（256×2048，8 帧纵向排列）和床贴图，其它都是 256×256。
@@ -198,7 +206,7 @@ separate textures, since the game pulls the base block texture on its own.
 - Crimson and warped stem sides are animated. A vertical sprite sheet with .png.mcmeta, smoothed
   with interpolate, loops without a visible jump.
 
-All in all that is 210 textures plus 2 animation metadata files.
+All in all that is 215 textures plus 2 animation metadata files.
 
 ## Main texture list
 - grass_block_top.png Grass block top (realistic grass, source halo removed, no grid when tiled)
@@ -302,6 +310,14 @@ All in all that is 210 textures plus 2 animation metadata files.
 - `block/fire_coral.png` Fire coral (red branching)
 - `block/horn_coral.png` Horn coral (golden antler branches)
 - Cutout cross plants, distinct blocks from the solid coral blocks above; AI realistic bases with black background cut out, fire coral branches thickened procedurally
+
+## Coral fans (5 kinds, low fan-shaped cutout)
+- `block/tube_coral_fan.png` Tube coral fan (low blue fan)
+- `block/brain_coral_fan.png` Brain coral fan (pink branching fan)
+- `block/bubble_coral_fan.png` Bubble coral fan (purple clustered fan)
+- `block/fire_coral_fan.png` Fire coral fan (dense red fan)
+- `block/horn_coral_fan.png` Horn coral fan (golden flat fan)
+- Low semicircular fan-shaped cross textures, a third category distinct from coral blocks and plants
 
 Shape variants like slabs, stairs, walls, pressure plates and buttons need no separate textures.
 The game reuses the base block textures listed above.

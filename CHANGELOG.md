@@ -5,6 +5,19 @@ A realistic 256X resource pack for Minecraft Java Edition 1.21.11. This file rec
 
 ---
 
+## v1.5.2 — 五种珊瑚扇 / Five Coral Fans
+
+新增五种珊瑚扇贴图，材质包扩充至 215 张。
+
+Adds five coral fan textures, bringing the pack to 215 textures.
+
+- `block/tube_coral_fan.png` 管珊瑚扇（蓝色矮扇）
+- `block/brain_coral_fan.png` 脑纹珊瑚扇（粉色分叉扇）
+- `block/bubble_coral_fan.png` 气泡珊瑚扇（紫色团扇）
+- `block/fire_coral_fan.png` 火珊瑚扇（红色密枝扇）
+- `block/horn_coral_fan.png` 鹿角珊瑚扇（黄金扁平扇）
+- 低矮半圆扇形十字花，和实心珊瑚块、珊瑚植株是三类不同方块；AI 写实底图抠黑底
+
 ## v1.5.1 — 五种珊瑚植株 / Five Coral Plants
 
 新增五种珊瑚植株贴图，材质包扩充至 210 张。
